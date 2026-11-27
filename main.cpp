@@ -22,7 +22,7 @@ int main()
         computeSort(courseGrade);
         print(courseGrade);
     } catch (...) {
-        std::print("Other error!\n");
+        std::print("error!\n");
     }
 
     return 0;
